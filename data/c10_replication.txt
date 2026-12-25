@@ -1,0 +1,10 @@
+later laws 0: median 6.202 mean 6.202 quartiles 6.202 6.202; sequences with 0 bits 0.0%; pasts ending constant 0.8%
+later laws 1: median 6.175 mean 5.920 quartiles 5.941 6.194; sequences with 0 bits 0.0%; pasts ending constant 2.3%
+later laws 2: median 6.107 mean 5.753 quartiles 5.487 6.188; sequences with 0 bits 1.7%; pasts ending constant 4.2%
+later laws 3: median 6.070 mean 5.709 quartiles 5.466 6.188; sequences with 0 bits 1.7%; pasts ending constant 4.8%
+later laws 4: median 6.070 mean 5.490 quartiles 5.378 6.188; sequences with 0 bits 5.0%; pasts ending constant 8.3%
+later laws 5: median 6.054 mean 5.312 quartiles 5.319 6.173; sequences with 0 bits 8.3%; pasts ending constant 11.3%
+
+real	0m2.759s
+user	0m5.447s
+sys	0m0.044s

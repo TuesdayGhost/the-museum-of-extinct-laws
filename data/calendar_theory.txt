@@ -1,0 +1,3 @@
+200 {'extinction day': 0.6094, 'rule 90/60 at 2^k': 0.3022, 'rule 150 at 2^k': 0.1446, 'rule 90 at 2^j+2^k': 0.0695}
+232 {'extinction day': 0.5547, 'rule 90/60 at 2^k': 0.2607, 'rule 150 at 2^k': 0.1349, 'rule 90 at 2^j+2^k': 0.0681}
+18 {'extinction day': 0.5762, 'rule 90/60 at 2^k': 0.2836, 'rule 150 at 2^k': 0.1412, 'rule 90 at 2^j+2^k': 0.0698}

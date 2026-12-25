@@ -1,0 +1,6 @@
+// Walks through every room in both languages; fails on any script error. Usage: node tests/visit.js outdir [width]
+const { chromium } = require('playwright'), path = require('path'); (async () => { const out = process.argv[2], w = +(process.argv[3] || 1360), b = await chromium.launch(); let err = 0;
+  await Promise.all(['en', 'ja'].map(async L => { const p = await b.newPage({ viewport: { width: w, height: 860 }, deviceScaleFactor: 1 }); p.on('pageerror', e => { err++; console.log('ERROR', L, e.message); }); p.on('console', m => { if (m.type() === 'error') { err++; console.log('CONSOLE', L, m.text()); } });
+    await p.goto('file://' + path.resolve(__dirname, '../museum/museum.html')); if ((await p.evaluate(() => LANG())) !== L) await p.click('#lang');
+    for (const k of ['hall', 'gentle', 'lab', 'tide', 'twins', 'embers', 'depth', 'failures', 'office']) { await p.evaluate(k => location.hash = k, k); await p.waitForTimeout(350); const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 0) { err++; console.log('OVERFLOW', L, k, o); } if (out) await p.screenshot({ path: `${out}/${L}_${k}_${w}.png`, fullPage: true }); } }));
+  await b.close(); console.log('errors', err); process.exit(err ? 1 : 0); })();

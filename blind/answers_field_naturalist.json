@@ -1,0 +1,1517 @@
+{
+ "I-01": {
+  "best": [
+   [
+    43,
+    3
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     212,
+     3
+    ]
+   ]
+  ],
+  "confidence": 0.99,
+  "verdict": "ambiguous",
+  "note": "43 and 212 for 3 steps leave the same word statistics; every other history (including shorter reigns) is >6 nats worse."
+ },
+ "I-02": {
+  "best": [
+   [
+    90,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     150,
+     3
+    ]
+   ],
+   [
+    [
+     60,
+     1
+    ]
+   ],
+   [
+    [
+     30,
+     3
+    ]
+   ],
+   [
+    [
+     45,
+     3
+    ]
+   ],
+   [
+    [
+     204,
+     1
+    ]
+   ],
+   [
+    [
+     170,
+     1
+    ]
+   ],
+   [
+    [
+     51,
+     2
+    ]
+   ],
+   [
+    [
+     106,
+     2
+    ]
+   ],
+   [
+    [
+     105,
+     1
+    ]
+   ],
+   [
+    [
+     153,
+     3
+    ]
+   ]
+  ],
+  "confidence": 0.95,
+  "verdict": "undeterminable",
+  "note": "Looks exactly like living law 62 acting on fair coins: any uniformity-preserving extinct law (about 30 laws, any reign) fits equally; 167/229 for 1 step are a ~3% outside chance."
+ },
+ "I-03": {
+  "best": [
+   [
+    150,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     90,
+     2
+    ]
+   ],
+   [
+    [
+     60,
+     3
+    ]
+   ],
+   [
+    [
+     30,
+     1
+    ]
+   ],
+   [
+    [
+     45,
+     3
+    ]
+   ],
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     170,
+     3
+    ]
+   ],
+   [
+    [
+     51,
+     1
+    ]
+   ],
+   [
+    [
+     106,
+     1
+    ]
+   ],
+   [
+    [
+     105,
+     2
+    ]
+   ],
+   [
+    [
+     169,
+     2
+    ]
+   ]
+  ],
+  "confidence": 0.98,
+  "verdict": "undeterminable",
+  "note": "Looks exactly like living law 146 acting on fair coins: any uniformity-preserving extinct law, any reign, fits equally."
+ },
+ "I-04": {
+  "best": [
+   [
+    76,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     56,
+     1
+    ]
+   ],
+   [
+    [
+     70,
+     1
+    ]
+   ],
+   [
+    [
+     98,
+     1
+    ]
+   ],
+   [
+    [
+     50,
+     1
+    ]
+   ],
+   [
+    [
+     28,
+     1
+    ]
+   ],
+   [
+    [
+     76,
+     2
+    ]
+   ],
+   [
+    [
+     76,
+     3
+    ]
+   ]
+  ],
+  "confidence": 0.98,
+  "verdict": "ambiguous",
+  "note": "Six laws (28, 50, 56, 70, 76, 98; 76 with any reign) give the same words after law 97."
+ },
+ "I-05": {
+  "best": [
+   [
+    187,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     242,
+     2
+    ]
+   ],
+   [
+    [
+     242,
+     1
+    ]
+   ],
+   [
+    [
+     79,
+     1
+    ]
+   ],
+   [
+    [
+     186,
+     3
+    ]
+   ],
+   [
+    [
+     231,
+     3
+    ]
+   ],
+   [
+    [
+     243,
+     1
+    ]
+   ],
+   [
+    [
+     221,
+     1
+    ]
+   ],
+   [
+    [
+     189,
+     3
+    ]
+   ],
+   [
+    [
+     207,
+     3
+    ]
+   ],
+   [
+    [
+     231,
+     2
+    ]
+   ]
+  ],
+  "confidence": 0.52,
+  "verdict": "ambiguous",
+  "note": "Best class is 187/189/207/221/231/243; 242, 79 and 186 fit about equally well, as the living law 211 left few surviving words."
+ },
+ "I-06": {
+  "best": [
+   [
+    60,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     90,
+     3
+    ]
+   ],
+   [
+    [
+     150,
+     2
+    ]
+   ],
+   [
+    [
+     30,
+     2
+    ]
+   ],
+   [
+    [
+     45,
+     3
+    ]
+   ],
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     170,
+     2
+    ]
+   ],
+   [
+    [
+     51,
+     2
+    ]
+   ],
+   [
+    [
+     106,
+     3
+    ]
+   ],
+   [
+    [
+     105,
+     3
+    ]
+   ],
+   [
+    [
+     149,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.99,
+  "verdict": "undeterminable",
+  "note": "Looks exactly like living law 118 acting on fair coins: any uniformity-preserving extinct law fits equally."
+ },
+ "I-07": {
+  "best": [
+   [
+    141,
+    3
+   ]
+  ],
+  "alternatives": [],
+  "confidence": 0.96,
+  "verdict": "identified",
+  "note": "141 for 3 steps; the law is firm at ~99%, the reign (3 rather than 2) at ~97%, 197 is the only other law in reach."
+ },
+ "I-08": {
+  "best": [
+   [
+    93,
+    3
+   ]
+  ],
+  "alternatives": [],
+  "confidence": 0.99,
+  "verdict": "identified",
+  "note": "93 for 3 steps wins by >9 nats over a shorter reign and >10 over any other law."
+ },
+ "I-09": {
+  "best": [
+   [
+    90,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     150,
+     2
+    ]
+   ],
+   [
+    [
+     60,
+     1
+    ]
+   ],
+   [
+    [
+     30,
+     2
+    ]
+   ],
+   [
+    [
+     45,
+     2
+    ]
+   ],
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     175,
+     2
+    ]
+   ],
+   [
+    [
+     80,
+     3
+    ]
+   ],
+   [
+    [
+     170,
+     2
+    ]
+   ],
+   [
+    [
+     51,
+     2
+    ]
+   ],
+   [
+    [
+     106,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.78,
+  "verdict": "undeterminable",
+  "note": "Law 175 keeps so little that the uniformity-preserving laws (and also 10, 80, 175, 245) all fit; several dozen other laws are only ~1 nat worse."
+ },
+ "I-10": {
+  "best": [
+   [
+    38,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     100,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.99,
+  "verdict": "ambiguous",
+  "note": "38 and 100 for 1 step are indistinguishable; the rest are >6 nats worse."
+ },
+ "I-11": {
+  "best": [
+   [
+    177,
+    3
+   ]
+  ],
+  "alternatives": [],
+  "confidence": 0.97,
+  "verdict": "identified",
+  "note": "177 for 3 steps; 163 for 3 steps is the only serious rival (~2%)."
+ },
+ "I-12": {
+  "best": [
+   [
+    68,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     140,
+     3
+    ]
+   ],
+   [
+    [
+     196,
+     3
+    ]
+   ],
+   [
+    [
+     112,
+     1
+    ]
+   ],
+   [
+    [
+     48,
+     1
+    ]
+   ],
+   [
+    [
+     116,
+     1
+    ]
+   ],
+   [
+    [
+     24,
+     1
+    ]
+   ],
+   [
+    [
+     12,
+     3
+    ]
+   ],
+   [
+    [
+     34,
+     2
+    ]
+   ],
+   [
+    [
+     46,
+     1
+    ]
+   ],
+   [
+    [
+     14,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.83,
+  "verdict": "ambiguous",
+  "note": "A class of a dozen laws (12, 14, 24, 34, 46, 48, 66, 68, 112, 116) gives the same words; 140 for 3 steps fits equally well but is a single history."
+ },
+ "II-01": {
+  "best": [
+   [
+    204,
+    1
+   ],
+   [
+    97,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     89,
+     1
+    ],
+    [
+     97,
+     1
+    ]
+   ],
+   [
+    [
+     15,
+     1
+    ],
+    [
+     134,
+     1
+    ]
+   ],
+   [
+    [
+     97,
+     1
+    ],
+    [
+     204,
+     1
+    ]
+   ],
+   [
+    [
+     45,
+     1
+    ],
+    [
+     134,
+     1
+    ]
+   ],
+   [
+    [
+     120,
+     1
+    ],
+    [
+     97,
+     1
+    ]
+   ],
+   [
+    [
+     90,
+     1
+    ],
+    [
+     97,
+     1
+    ]
+   ],
+   [
+    [
+     75,
+     1
+    ],
+    [
+     134,
+     1
+    ]
+   ],
+   [
+    [
+     106,
+     1
+    ],
+    [
+     97,
+     1
+    ]
+   ],
+   [
+    [
+     153,
+     1
+    ],
+    [
+     134,
+     1
+    ]
+   ],
+   [
+    [
+     170,
+     1
+    ],
+    [
+     134,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.99,
+  "verdict": "ambiguous",
+  "note": "Class of 72 pairs: one step of 97 or 134 (or a pair amounting to that) plus one partner that leaves uniformity intact, so one of the two laws is seen and the other leaves no trace."
+ },
+ "II-02": {
+  "best": [
+   [
+    142,
+    1
+   ],
+   [
+    159,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     113,
+     1
+    ],
+    [
+     249,
+     1
+    ]
+   ],
+   [
+    [
+     142,
+     1
+    ],
+    [
+     249,
+     1
+    ]
+   ],
+   [
+    [
+     113,
+     1
+    ],
+    [
+     159,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.99,
+  "verdict": "identified",
+  "note": "Only the four pairs {142 or 113} then {159 or 249} fit; they are relabellings of 0/1 in the unobserved worlds."
+ },
+ "II-03": {
+  "best": [
+   [
+    110,
+    1
+   ],
+   [
+    75,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     145,
+     1
+    ],
+    [
+     210,
+     1
+    ]
+   ],
+   [
+    [
+     193,
+     1
+    ],
+    [
+     210,
+     1
+    ]
+   ],
+   [
+    [
+     62,
+     1
+    ],
+    [
+     75,
+     1
+    ]
+   ],
+   [
+    [
+     118,
+     1
+    ],
+    [
+     75,
+     1
+    ]
+   ],
+   [
+    [
+     137,
+     1
+    ],
+    [
+     210,
+     1
+    ]
+   ],
+   [
+    [
+     131,
+     1
+    ],
+    [
+     210,
+     1
+    ]
+   ],
+   [
+    [
+     124,
+     1
+    ],
+    [
+     75,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.99,
+  "verdict": "ambiguous",
+  "note": "Eight pairs fit equally: first law one of 62/110/118/124 (or 131/137/145/193), second 75 (or 210)."
+ },
+ "II-04": {
+  "best": [
+   [
+    10,
+    1
+   ],
+   [
+    238,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     245,
+     1
+    ],
+    [
+     63,
+     1
+    ]
+   ],
+   [
+    [
+     245,
+     1
+    ],
+    [
+     58,
+     1
+    ]
+   ],
+   [
+    [
+     10,
+     1
+    ],
+    [
+     206,
+     1
+    ]
+   ],
+   [
+    [
+     245,
+     1
+    ],
+    [
+     119,
+     1
+    ]
+   ],
+   [
+    [
+     245,
+     1
+    ],
+    [
+     114,
+     1
+    ]
+   ],
+   [
+    [
+     80,
+     1
+    ],
+    [
+     206,
+     1
+    ]
+   ],
+   [
+    [
+     80,
+     1
+    ],
+    [
+     220,
+     1
+    ]
+   ],
+   [
+    [
+     80,
+     1
+    ],
+    [
+     238,
+     1
+    ]
+   ],
+   [
+    [
+     175,
+     1
+    ],
+    [
+     115,
+     1
+    ]
+   ],
+   [
+    [
+     175,
+     1
+    ],
+    [
+     118,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.99,
+  "verdict": "ambiguous",
+  "note": "32 pairs fit equally: first law 10/80/175/245, second one of 16 laws that differ only on neighbourhoods the first law never produces."
+ },
+ "II-05": {
+  "best": [
+   [
+    28,
+    1
+   ],
+   [
+    233,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     227,
+     1
+    ],
+    [
+     150,
+     1
+    ]
+   ],
+   [
+    [
+     28,
+     1
+    ],
+    [
+     105,
+     1
+    ]
+   ],
+   [
+    [
+     70,
+     1
+    ],
+    [
+     105,
+     1
+    ]
+   ],
+   [
+    [
+     185,
+     1
+    ],
+    [
+     150,
+     1
+    ]
+   ],
+   [
+    [
+     98,
+     1
+    ],
+    [
+     233,
+     1
+    ]
+   ],
+   [
+    [
+     157,
+     1
+    ],
+    [
+     151,
+     1
+    ]
+   ],
+   [
+    [
+     205,
+     1
+    ],
+    [
+     150,
+     1
+    ]
+   ],
+   [
+    [
+     50,
+     1
+    ],
+    [
+     233,
+     1
+    ]
+   ],
+   [
+    [
+     76,
+     1
+    ],
+    [
+     105,
+     1
+    ]
+   ],
+   [
+    [
+     76,
+     1
+    ],
+    [
+     233,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.94,
+  "verdict": "ambiguous",
+  "note": "24 pairs fit equally (e.g. first law 28/50/56/70/76/98 or complements, then 105/233 or 150/151); 37 then 150 is the best outside chance (~4%)."
+ },
+ "II-06": {
+  "best": [
+   [
+    132,
+    1
+   ],
+   [
+    245,
+    1
+   ]
+  ],
+  "alternatives": [
+   [
+    [
+     123,
+     1
+    ],
+    [
+     175,
+     1
+    ]
+   ],
+   [
+    [
+     33,
+     1
+    ],
+    [
+     245,
+     1
+    ]
+   ],
+   [
+    [
+     222,
+     1
+    ],
+    [
+     175,
+     1
+    ]
+   ],
+   [
+    [
+     132,
+     1
+    ],
+    [
+     175,
+     1
+    ]
+   ],
+   [
+    [
+     123,
+     1
+    ],
+    [
+     245,
+     1
+    ]
+   ],
+   [
+    [
+     33,
+     1
+    ],
+    [
+     175,
+     1
+    ]
+   ],
+   [
+    [
+     222,
+     1
+    ],
+    [
+     245,
+     1
+    ]
+   ]
+  ],
+  "confidence": 0.7,
+  "verdict": "ambiguous",
+  "note": "132 then 245 leads; 132 then 175 (~16%) and 96 then 47 (~14%) are real alternatives."
+ },
+ "III-01": {
+  "best": [
+   [
+    233,
+    2
+   ]
+  ],
+  "alternatives": [],
+  "confidence": 0.995,
+  "verdict": "identified",
+  "note": "An extinct law existed: 233 beats \"none\" by >600 nats and the runner-up (218) by 85."
+ },
+ "III-02": {
+  "best": [
+   [
+    201,
+    2
+   ]
+  ],
+  "alternatives": [],
+  "confidence": 0.995,
+  "verdict": "identified",
+  "note": "An extinct law existed: 201 beats \"none\" by >600 nats and the runner-up (151) by >300; one more step of 180 brings its fossil back as a shifted copy."
+ },
+ "III-03": {
+  "best": [],
+  "alternatives": [
+   [
+    [
+     60,
+     2
+    ]
+   ],
+   [
+    [
+     102,
+     2
+    ]
+   ],
+   [
+    [
+     153,
+     2
+    ]
+   ],
+   [
+    [
+     195,
+     2
+    ]
+   ],
+   [
+    [
+     154,
+     2
+    ]
+   ],
+   [
+    [
+     166,
+     2
+    ]
+   ],
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     170,
+     2
+    ]
+   ],
+   [
+    [
+     51,
+     2
+    ]
+   ],
+   [
+    [
+     45,
+     2
+    ]
+   ]
+  ],
+  "confidence": 0.75,
+  "verdict": "undeterminable",
+  "note": "No trace of an extinct law in six independent echoes; only the ~30 uniformity-preserving laws could hide here, and the death clock (64) mildly favours 60/102/153/195 among those while excluding 90/165."
+ },
+ "III-04": {
+  "best": [],
+  "alternatives": [
+   [
+    [
+     106,
+     2
+    ]
+   ],
+   [
+    [
+     75,
+     2
+    ]
+   ],
+   [
+    [
+     180,
+     2
+    ]
+   ],
+   [
+    [
+     45,
+     2
+    ]
+   ],
+   [
+    [
+     30,
+     2
+    ]
+   ],
+   [
+    [
+     150,
+     2
+    ]
+   ],
+   [
+    [
+     105,
+     2
+    ]
+   ],
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     170,
+     2
+    ]
+   ],
+   [
+    [
+     51,
+     2
+    ]
+   ]
+  ],
+  "confidence": 0.8,
+  "verdict": "undeterminable",
+  "note": "Running 150 to age 2048 returns the world to its state at the change of law: that state is indistinguishable from fair coins; 60/90/102/153/165/195 are excluded by the death clock."
+ },
+ "III-05": {
+  "best": [
+   [
+    127,
+    2
+   ]
+  ],
+  "alternatives": [],
+  "confidence": 0.995,
+  "verdict": "identified",
+  "note": "An extinct law existed: 127 beats \"none\" by >1500 nats and the runner-up (126) by >200."
+ },
+ "III-06": {
+  "best": [],
+  "alternatives": [
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     51,
+     2
+    ]
+   ],
+   [
+    [
+     170,
+     2
+    ]
+   ],
+   [
+    [
+     15,
+     2
+    ]
+   ],
+   [
+    [
+     85,
+     2
+    ]
+   ],
+   [
+    [
+     29,
+     2
+    ]
+   ],
+   [
+    [
+     71,
+     2
+    ]
+   ],
+   [
+    [
+     90,
+     2
+    ]
+   ],
+   [
+    [
+     30,
+     2
+    ]
+   ],
+   [
+    [
+     184,
+     2
+    ]
+   ]
+  ],
+  "confidence": 0.8,
+  "verdict": "undeterminable",
+  "note": "Density and words match law 184 acting on fair coins; only uniformity-preserving laws and a few density-1/2 laws (29, 71, 184, 226) could be hidden."
+ },
+ "III-07": {
+  "best": [],
+  "alternatives": [
+   [
+    [
+     106,
+     2
+    ]
+   ],
+   [
+    [
+     150,
+     2
+    ]
+   ],
+   [
+    [
+     105,
+     2
+    ]
+   ],
+   [
+    [
+     45,
+     2
+    ]
+   ],
+   [
+    [
+     120,
+     2
+    ]
+   ],
+   [
+    [
+     30,
+     2
+    ]
+   ],
+   [
+    [
+     180,
+     2
+    ]
+   ],
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     170,
+     2
+    ]
+   ],
+   [
+    [
+     51,
+     2
+    ]
+   ]
+  ],
+  "confidence": 0.78,
+  "verdict": "undeterminable",
+  "note": "At age 64 law 180 has returned a shifted copy of the state at the change of law and it looks like fair coins; 60/90/102/153/165/195 are excluded by the death clock."
+ },
+ "III-08": {
+  "best": [],
+  "alternatives": [
+   [
+    [
+     150,
+     2
+    ]
+   ],
+   [
+    [
+     105,
+     2
+    ]
+   ],
+   [
+    [
+     154,
+     2
+    ]
+   ],
+   [
+    [
+     195,
+     2
+    ]
+   ],
+   [
+    [
+     60,
+     2
+    ]
+   ],
+   [
+    [
+     212,
+     2
+    ]
+   ],
+   [
+    [
+     43,
+     2
+    ]
+   ],
+   [
+    [
+     204,
+     2
+    ]
+   ],
+   [
+    [
+     30,
+     2
+    ]
+   ],
+   [
+    [
+     90,
+     2
+    ]
+   ]
+  ],
+  "confidence": 0.78,
+  "verdict": "undeterminable",
+  "note": "No deviation from fair coins; besides uniformity-preserving laws, a few weak ones (43, 212, 11, 121, 199) cannot be excluded after 31 steps of 106."
+ }
+}

@@ -1,0 +1,1285 @@
+{
+ "ancestor_counter": [
+  {
+   "id": "I-01",
+   "truth": [
+    [
+     212,
+     3
+    ]
+   ],
+   "living": [
+    182,
+    1
+   ],
+   "best": [
+    [
+     212,
+     3
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-02",
+   "truth": [
+    [
+     166,
+     3
+    ]
+   ],
+   "living": [
+    62,
+    1
+   ],
+   "best": [
+    [
+     204,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-03",
+   "truth": [
+    [
+     170,
+     2
+    ]
+   ],
+   "living": [
+    146,
+    1
+   ],
+   "best": [
+    [
+     204,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-04",
+   "truth": [
+    [
+     50,
+     1
+    ]
+   ],
+   "living": [
+    97,
+    1
+   ],
+   "best": [
+    [
+     76,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "I-05",
+   "truth": [
+    [
+     227,
+     2
+    ]
+   ],
+   "living": [
+    211,
+    2
+   ],
+   "best": [
+    [
+     243,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": false,
+   "listed": false,
+   "conf": 0.551,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "I-06",
+   "truth": [
+    [
+     225,
+     1
+    ]
+   ],
+   "living": [
+    118,
+    1
+   ],
+   "best": [
+    [
+     204,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-07",
+   "truth": [
+    [
+     141,
+     3
+    ]
+   ],
+   "living": [
+    135,
+    2
+   ],
+   "best": [
+    [
+     141,
+     3
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-08",
+   "truth": [
+    [
+     93,
+     3
+    ]
+   ],
+   "living": [
+    212,
+    1
+   ],
+   "best": [
+    [
+     93,
+     3
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-09",
+   "truth": [
+    [
+     150,
+     2
+    ]
+   ],
+   "living": [
+    175,
+    1
+   ],
+   "best": [
+    [
+     204,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.814,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-10",
+   "truth": [
+    [
+     38,
+     1
+    ]
+   ],
+   "living": [
+    78,
+    1
+   ],
+   "best": [
+    [
+     100,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-11",
+   "truth": [
+    [
+     177,
+     3
+    ]
+   ],
+   "living": [
+    58,
+    1
+   ],
+   "best": [
+    [
+     177,
+     3
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.962,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-12",
+   "truth": [
+    [
+     68,
+     2
+    ]
+   ],
+   "living": [
+    244,
+    2
+   ],
+   "best": [
+    [
+     68,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.819,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-01",
+   "truth": [
+    [
+     210,
+     1
+    ],
+    [
+     97,
+     1
+    ]
+   ],
+   "living": [
+    78,
+    1
+   ],
+   "best": [
+    [
+     97,
+     1
+    ],
+    [
+     204,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-02",
+   "truth": [
+    [
+     142,
+     1
+    ],
+    [
+     159,
+     1
+    ]
+   ],
+   "living": [
+    83,
+    1
+   ],
+   "best": [
+    [
+     142,
+     1
+    ],
+    [
+     249,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-03",
+   "truth": [
+    [
+     137,
+     1
+    ],
+    [
+     210,
+     1
+    ]
+   ],
+   "living": [
+    82,
+    1
+   ],
+   "best": [
+    [
+     110,
+     1
+    ],
+    [
+     75,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-04",
+   "truth": [
+    [
+     175,
+     1
+    ],
+    [
+     63,
+     1
+    ]
+   ],
+   "living": [
+    200,
+    1
+   ],
+   "best": [
+    [
+     80,
+     1
+    ],
+    [
+     110,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-05",
+   "truth": [
+    [
+     179,
+     1
+    ],
+    [
+     151,
+     1
+    ]
+   ],
+   "living": [
+    63,
+    1
+   ],
+   "best": [
+    [
+     50,
+     1
+    ],
+    [
+     105,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-06",
+   "truth": [
+    [
+     123,
+     1
+    ],
+    [
+     245,
+     1
+    ]
+   ],
+   "living": [
+    198,
+    1
+   ],
+   "best": [
+    [
+     222,
+     1
+    ],
+    [
+     175,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": false,
+   "listed": true,
+   "conf": 0.69,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "III-01",
+   "truth": [
+    [
+     233,
+     2
+    ]
+   ],
+   "living": [
+    184,
+    32
+   ],
+   "best": [
+    [
+     233,
+     2
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "identified"
+  },
+  {
+   "id": "III-02",
+   "truth": [
+    [
+     201,
+     2
+    ]
+   ],
+   "living": [
+    180,
+    31
+   ],
+   "best": [
+    [
+     201,
+     2
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "identified"
+  },
+  {
+   "id": "III-03",
+   "truth": [],
+   "living": [
+    90,
+    31
+   ],
+   "best": [],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.94,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-04",
+   "truth": [
+    [
+     166,
+     2
+    ]
+   ],
+   "living": [
+    150,
+    63
+   ],
+   "best": [],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.95,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-05",
+   "truth": [
+    [
+     127,
+     2
+    ]
+   ],
+   "living": [
+    180,
+    31
+   ],
+   "best": [
+    [
+     127,
+     2
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "identified"
+  },
+  {
+   "id": "III-06",
+   "truth": [
+    [
+     75,
+     2
+    ]
+   ],
+   "living": [
+    184,
+    32
+   ],
+   "best": [],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.94,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-07",
+   "truth": [],
+   "living": [
+    180,
+    64
+   ],
+   "best": [],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.95,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-08",
+   "truth": [
+    [
+     43,
+     2
+    ]
+   ],
+   "living": [
+    106,
+    31
+   ],
+   "best": [
+    [
+     212,
+     2
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.97,
+   "verdict": "identified"
+  }
+ ],
+ "field_naturalist": [
+  {
+   "id": "I-01",
+   "truth": [
+    [
+     212,
+     3
+    ]
+   ],
+   "living": [
+    182,
+    1
+   ],
+   "best": [
+    [
+     43,
+     3
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "I-02",
+   "truth": [
+    [
+     166,
+     3
+    ]
+   ],
+   "living": [
+    62,
+    1
+   ],
+   "best": [
+    [
+     90,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.95,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-03",
+   "truth": [
+    [
+     170,
+     2
+    ]
+   ],
+   "living": [
+    146,
+    1
+   ],
+   "best": [
+    [
+     150,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-04",
+   "truth": [
+    [
+     50,
+     1
+    ]
+   ],
+   "living": [
+    97,
+    1
+   ],
+   "best": [
+    [
+     76,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.98,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "I-05",
+   "truth": [
+    [
+     227,
+     2
+    ]
+   ],
+   "living": [
+    211,
+    2
+   ],
+   "best": [
+    [
+     187,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": false,
+   "listed": false,
+   "conf": 0.52,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "I-06",
+   "truth": [
+    [
+     225,
+     1
+    ]
+   ],
+   "living": [
+    118,
+    1
+   ],
+   "best": [
+    [
+     60,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-07",
+   "truth": [
+    [
+     141,
+     3
+    ]
+   ],
+   "living": [
+    135,
+    2
+   ],
+   "best": [
+    [
+     141,
+     3
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.96,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-08",
+   "truth": [
+    [
+     93,
+     3
+    ]
+   ],
+   "living": [
+    212,
+    1
+   ],
+   "best": [
+    [
+     93,
+     3
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-09",
+   "truth": [
+    [
+     150,
+     2
+    ]
+   ],
+   "living": [
+    175,
+    1
+   ],
+   "best": [
+    [
+     90,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.78,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "I-10",
+   "truth": [
+    [
+     38,
+     1
+    ]
+   ],
+   "living": [
+    78,
+    1
+   ],
+   "best": [
+    [
+     38,
+     1
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "I-11",
+   "truth": [
+    [
+     177,
+     3
+    ]
+   ],
+   "living": [
+    58,
+    1
+   ],
+   "best": [
+    [
+     177,
+     3
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.97,
+   "verdict": "identified"
+  },
+  {
+   "id": "I-12",
+   "truth": [
+    [
+     68,
+     2
+    ]
+   ],
+   "living": [
+    244,
+    2
+   ],
+   "best": [
+    [
+     68,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.83,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-01",
+   "truth": [
+    [
+     210,
+     1
+    ],
+    [
+     97,
+     1
+    ]
+   ],
+   "living": [
+    78,
+    1
+   ],
+   "best": [
+    [
+     204,
+     1
+    ],
+    [
+     97,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-02",
+   "truth": [
+    [
+     142,
+     1
+    ],
+    [
+     159,
+     1
+    ]
+   ],
+   "living": [
+    83,
+    1
+   ],
+   "best": [
+    [
+     142,
+     1
+    ],
+    [
+     159,
+     1
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "identified"
+  },
+  {
+   "id": "II-03",
+   "truth": [
+    [
+     137,
+     1
+    ],
+    [
+     210,
+     1
+    ]
+   ],
+   "living": [
+    82,
+    1
+   ],
+   "best": [
+    [
+     110,
+     1
+    ],
+    [
+     75,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-04",
+   "truth": [
+    [
+     175,
+     1
+    ],
+    [
+     63,
+     1
+    ]
+   ],
+   "living": [
+    200,
+    1
+   ],
+   "best": [
+    [
+     10,
+     1
+    ],
+    [
+     238,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.99,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-05",
+   "truth": [
+    [
+     179,
+     1
+    ],
+    [
+     151,
+     1
+    ]
+   ],
+   "living": [
+    63,
+    1
+   ],
+   "best": [
+    [
+     28,
+     1
+    ],
+    [
+     233,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.94,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "II-06",
+   "truth": [
+    [
+     123,
+     1
+    ],
+    [
+     245,
+     1
+    ]
+   ],
+   "living": [
+    198,
+    1
+   ],
+   "best": [
+    [
+     132,
+     1
+    ],
+    [
+     245,
+     1
+    ]
+   ],
+   "exact": false,
+   "cls": false,
+   "listed": true,
+   "conf": 0.7,
+   "verdict": "ambiguous"
+  },
+  {
+   "id": "III-01",
+   "truth": [
+    [
+     233,
+     2
+    ]
+   ],
+   "living": [
+    184,
+    32
+   ],
+   "best": [
+    [
+     233,
+     2
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.995,
+   "verdict": "identified"
+  },
+  {
+   "id": "III-02",
+   "truth": [
+    [
+     201,
+     2
+    ]
+   ],
+   "living": [
+    180,
+    31
+   ],
+   "best": [
+    [
+     201,
+     2
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.995,
+   "verdict": "identified"
+  },
+  {
+   "id": "III-03",
+   "truth": [],
+   "living": [
+    90,
+    31
+   ],
+   "best": [],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.75,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-04",
+   "truth": [
+    [
+     166,
+     2
+    ]
+   ],
+   "living": [
+    150,
+    63
+   ],
+   "best": [],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.8,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-05",
+   "truth": [
+    [
+     127,
+     2
+    ]
+   ],
+   "living": [
+    180,
+    31
+   ],
+   "best": [
+    [
+     127,
+     2
+    ]
+   ],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.995,
+   "verdict": "identified"
+  },
+  {
+   "id": "III-06",
+   "truth": [
+    [
+     75,
+     2
+    ]
+   ],
+   "living": [
+    184,
+    32
+   ],
+   "best": [],
+   "exact": false,
+   "cls": true,
+   "listed": true,
+   "conf": 0.8,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-07",
+   "truth": [],
+   "living": [
+    180,
+    64
+   ],
+   "best": [],
+   "exact": true,
+   "cls": true,
+   "listed": true,
+   "conf": 0.78,
+   "verdict": "undeterminable"
+  },
+  {
+   "id": "III-08",
+   "truth": [
+    [
+     43,
+     2
+    ]
+   ],
+   "living": [
+    106,
+    31
+   ],
+   "best": [],
+   "exact": false,
+   "cls": false,
+   "listed": true,
+   "conf": 0.78,
+   "verdict": "undeterminable"
+  }
+ ]
+}

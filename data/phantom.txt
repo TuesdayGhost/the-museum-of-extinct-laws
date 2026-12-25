@@ -1,0 +1,10 @@
+intermediate worlds: 7883 exact (an 11-cell comparison would have merged 2 of them wrongly)
+pasts 16777216
+ traceless (same as no extinct law) 416280 (of which uniform 27000)
+ exactly mimicked by ONE law 4536104 (degenerate constant worlds 676600)
+   ... none of whose mimics ever existed (PHANTOM) 1192360
+ no single-law mimic 11824832
+ mimicry relations proved at all lengths: 41639 (refuted and removed: 96)
+ phantom already complete when A2 died: 953328 ; created only by the living law B: 239032
+ phantom is the same function under another name: 808552 (before B 651528, by B 157024)
+ phantom is a coincidence of statistics only: 383808 (before B 301800, by B 82008)

@@ -1,0 +1,5 @@
+ring vs naive mismatches: 0
+exact block counts vs naive mismatches: 0
+long-word mismatches: 0
+data-processing violations: 0
+laws whose image of uniform is uniform: 30 : 15 30 45 51 60 75 85 86 89 90 101 102 105 106 120 135 149 150 153 154 165 166 169 170 180 195 204 210 225 240 

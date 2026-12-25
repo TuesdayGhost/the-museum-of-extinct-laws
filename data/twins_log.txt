@@ -1,0 +1,65 @@
+s=1 t=0  merges: by symmetry 93, proved by algebra 68; hash collisions refuted 0
+s=2 t=0  merges: by symmetry 9, proved by algebra 52; hash collisions refuted 0
+s=3 t=0  merges: by symmetry 9, proved by algebra 52; hash collisions refuted 0
+s=1 t=1  merges: by symmetry 8674, proved by algebra 6534; hash collisions refuted 0
+hairsbreadth s=2 t=1 B=1 laws 56 98 agree on all 10-cell words but are different
+hairsbreadth s=2 t=1 B=4 laws 62 118 agree on all 10-cell words but are different
+hairsbreadth s=2 t=1 B=32 laws 131 145 agree on all 10-cell words but are different
+hairsbreadth s=2 t=1 B=126 laws 56 98 agree on all 10-cell words but are different
+hairsbreadth s=2 t=1 B=126 laws 56 185 agree on all 10-cell words but are different
+hairsbreadth s=2 t=1 B=126 laws 13 69 agree on all 10-cell words but are different
+hairsbreadth s=2 t=1 B=126 laws 13 93 agree on all 10-cell words but are different
+hairsbreadth s=2 t=1 B=128 laws 185 227 agree on all 10-cell words but are different
+s=2 t=1  merges: by symmetry 2027, proved by algebra 5005; hash collisions refuted 8
+hairsbreadth s=1 t=2 B=128 laws 22 37 agree on all 10-cell words but are different
+hairsbreadth s=1 t=2 B=128 laws 22 164 agree on all 10-cell words but are different
+s=1 t=2  merges: by symmetry 8886, proved by algebra 6440; hash collisions refuted 2
+hairsbreadth s=2 t=2 B=4 laws 62 118 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=32 laws 28 70 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=32 laws 173 229 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=36 laws 14 84 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=36 laws 14 213 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=36 laws 7 21 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=36 laws 7 87 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=72 laws 9 65 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=128 laws 185 227 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=136 laws 185 227 agree on all 10-cell words but are different
+hairsbreadth s=2 t=2 B=160 laws 28 70 agree on all 10-cell words but are different
+s=2 t=2  merges: by symmetry 2375, proved by algebra 4958; hash collisions refuted 11
+hairsbreadth s=3 t=1 B=1 laws 141 197 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=2 laws 40 96 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=1 laws 56 98 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=4 laws 62 118 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=4 laws 111 125 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=4 laws 110 124 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=8 laws 235 249 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=9 laws 235 249 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=12 laws 176 186 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=32 laws 131 145 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=32 laws 9 65 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=32 laws 137 193 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=34 laws 176 186 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=46 laws 176 186 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=126 laws 56 98 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=126 laws 56 185 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=126 laws 13 69 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=126 laws 13 93 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=130 laws 40 96 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=128 laws 78 92 agree on all 10-cell words but are different
+hairsbreadth s=3 t=1 B=128 laws 185 227 agree on all 10-cell words but are different
+s=3 t=1  merges: by symmetry 1997, proved by algebra 4883; hash collisions refuted 21
+hairsbreadth s=1 t=3 B=32 laws 26 74 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=32 laws 26 82 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=105 laws 57 99 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=105 laws 57 198 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=128 laws 22 37 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=128 laws 22 164 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=128 laws 159 215 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=128 laws 159 235 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=136 laws 22 37 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=136 laws 22 164 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=150 laws 57 99 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=150 laws 57 198 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=160 laws 57 99 agree on all 10-cell words but are different
+hairsbreadth s=1 t=3 B=160 laws 57 198 agree on all 10-cell words but are different
+s=1 t=3  merges: by symmetry 8902, proved by algebra 6436; hash collisions refuted 14

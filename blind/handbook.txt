@@ -1,0 +1,4 @@
+FIELD HANDBOOK. The universe is a ring of cells, each 0 or 1. At creation every cell was an independent fair coin.
+A law is one of the 256 elementary cellular automata, Wolfram numbering: new[i] = (law >> (4*x[i-1]+2*x[i]+x[i+1])) & 1, synchronous, ring boundary.
+History: extinct law(s) acted first, for the stated reign; then the living law acted for its stated age; then the snapshot was taken. No noise anywhere.
+specimens.json: for each specimen, `cells` (cell 0 first, a ring) and `notes` (what is known). Laws were drawn uniformly from 0..255 in sets I and II (worlds that ended nearly constant were redrawn). In set III there may never have been an extinct law; if there was, it may have been any law.
