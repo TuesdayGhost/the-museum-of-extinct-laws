@@ -145,7 +145,7 @@ Ten claims went to an agent who wrote everything again without reading our code.
 
 If law 40 is mortal, how long does it live? Half-lives after a reign of s = 1, 2, 3 ... steps of law 78: 3, 4, 9, 21, 43, 88, 171, 358, 667, 1442, 3031, 5921. It doubles. My first estimate from P(00) was off by 1.33, my second by 1.5; only after letting law 40 finish its first two steps
 (111 turns into a new flaw) does the density of fronts settle at 9/32, and 9/32 x 16/9 = 1/2. Mean lifetime 2^(s+1). The refuted claim was a blunt version of a sharper one.
-Before printing "law 78 alone protects law 40" I checked the table. Six laws do. Measuring all six showed two kinds of protector: 78, 79, 92, 93 give a lifetime that doubles per step of reign, 58 and 114 one that grows by about four steps per step. I do not know why.
+Before printing "law 78 alone protects law 40" I checked the table. Six laws do. Measuring all six showed two kinds of protector: 78, 79, 92, 93 give a lifetime that doubles per step of reign, 58 and 114 one that grows by about four steps per step. (Wrong again; see 19.)
 The control ladder the sceptic asked for gave another surprise: copy a fossil's 4-cell statistics and the living law can no longer tell it from the real one. Fossils record in long words and act through short ones.
 
 ## 17. The coincidence, explained
@@ -157,5 +157,12 @@ Two worlds with different laws and different beginnings, and between them a tran
 ## 18. Where this leaves the question
 
 Can a law leave a fossil? Yes, and it is made of what the law forbade. Can one be reconstructed? Usually up to a twin, sometimes up to a phantom, and at a price that grows with the fourth power of depth.
-What I trust most: the exact counts, now reached twice independently, and T7, which anyone can check by hand. What I trust least: anything about 2-D (one survey, small worlds, one category invented after looking), "fourth power" beyond eight epochs, and T8 as a theorem.
+What I trust most: the exact counts, now reached twice independently, and T7, which anyone can check by hand. What I trust least: anything about 2-D (one survey, small worlds, one category invented after looking) and "fourth power" beyond eight epochs.
 What I would tell the person who rejected the first version: you were right, and the objection did not go away when the noise did. It moved into the beginning of the world. We measured it there.
+
+## 19. The second referee
+
+I sent the two late results and the finished wall texts to a fresh agent. T7 stands, with a shorter proof than mine: the dictionary is a bijection on every ring, and that is all one needs. No cellular automaton can do the dictionary's work.
+T8 is now a theorem, and the proof is theirs. The point I had missed is simple: law 78 never moves the border between a run of ones and the next run of zeros, so the world falls apart into independent blocks.
+And one more extrapolation of mine is dead. "Linear" for laws 58 and 114 rested on ten points. My own engine, run to s = 60, gives half-lives 39, 126, 327, 630, 1210, 2300. That is the second time in this project that I named a curve too early (see C9). It is now in the list of traps.
+The referee also found that the Japanese buttons in the room of phantoms pointed at the wrong stone, that I claimed "exhaustive" for a check that was partly sampled, and that the hall said "evidence rarely decays" two doors away from a room that says it often does.

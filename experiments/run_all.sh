@@ -17,6 +17,6 @@ python3 -c "import pandas as pd;l=pd.read_csv('$D/legacy_order.csv');l[(l.d_foss
 $B/persist 20000 128 < $D/persist_pairs.csv > $D/persist.csv
 $B/hunt2d 10000 1000000 > $D/hunt2d.csv
 python3 experiments/curate.py $D/hunt2d.csv | $B/specimen2d > $D/specimens2d.json
-python3 experiments/calendar_theory.py > $D/calendar_theory.txt & python3 experiments/blank_stone.py & wait
+python3 experiments/dictionary.py > $D/dictionary.txt & python3 experiments/calendar_theory.py > $D/calendar_theory.txt & python3 experiments/blank_stone.py & wait
 if [ -n "${SEAL:-}" ]; then python3 blind/score.py; fi   # the passphrase is in docs/FOR_FUTURE_RESEARCHERS.md
 python3 experiments/analyse.py

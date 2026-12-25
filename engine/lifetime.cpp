@@ -4,7 +4,7 @@
 // (178^s then 126): law 126 is poisoned by the dead law 178. Record the lowest density and when it climbs back to 0.25.
 #include "laws.hpp"
 static double dens(const Ring&X){u64 s=0;for(u64 w:X.w)s+=__builtin_popcountll(w);return s/(64.0*X.n);}
-int main(int c,char**v){size_t W=atoi(v[1]);int seeds=atoi(v[2]);struct J{int A,B,s,q;};vector<J>J_;for(int q=0;q<seeds;q++){for(int s=1;s<=12;s++)J_.push_back({78,40,s,q});for(int A:{58,79,92,93,114})for(int s=1;s<=10;s++)J_.push_back({A,40,s,q});for(int s=1;s<=6;s++)J_.push_back({178,126,s,q});}
+int main(int c,char**v){size_t W=atoi(v[1]);int seeds=atoi(v[2]);struct J{int A,B,s,q;};vector<J>J_;for(int q=0;q<seeds;q++){for(int s=1;s<=12;s++)J_.push_back({78,40,s,q});for(int A:{58,79,92,93,114})for(int s=1;s<=10;s++)J_.push_back({A,40,s,q});for(int A:{58,114})for(int s:{15,20,30,40,50,60})J_.push_back({A,40,s,q});for(int s=1;s<=6;s++)J_.push_back({178,126,s,q});}
   std::sort(J_.begin(),J_.end(),[](const J&a,const J&b){return a.s*(a.B==126?2:1)>b.s*(b.B==126?2:1);});
   printf("A,B,s,seed,defect,t_event,d0,dmin\n");
   #pragma omp parallel for schedule(dynamic,1)

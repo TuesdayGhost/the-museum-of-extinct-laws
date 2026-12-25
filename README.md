@@ -11,9 +11,9 @@ A computational research project and the museum that shows its results. Universe
 There is no noise anywhere, because an earlier version of the idea was rejected on the grounds that difficulty might only reflect the noise an investigator chose.
 
 Three things worth the visit:
-- **7.1% of the pasts we enumerated are perfectly explained by a simpler law that never existed.** A third of these are pure coincidence, exact to the last cell. (Twins and Phantoms)
+- **7.1% of the pasts we enumerated are perfectly explained by a simpler law that never existed.** A third of these are pure coincidence, yet the two pasts give every pattern, of every length, the same probability. (Twins and Phantoms)
 - **An afterlife that doubles.** Law 40 soon dies, except on ground prepared by one of six other laws. After four of them, every further step of the dead law's reign doubles the time law 40 survives. (The Ember Room)
-- **The past is not forbidden, only expensive.** Seeing twice as deep takes about sixteen times the rock. (The Shaft)
+- **The past is not forbidden, only expensive.** Seeing twice as deep takes roughly 13 to 20 times the rock. (The Shaft)
 
 ## これは何か
 計算機の中の宇宙を使った研究と、その結果を展示する博物館です。宇宙は一列のセルで、決定論的な法則がひとつずつ治めます。法則は死に、別の法則に替わります。死んだ法則について、何を知ることができるかを調べました。
@@ -24,7 +24,7 @@ Three things worth the visit:
 |---|---|
 | [`docs/FINDINGS.md`](docs/FINDINGS.md) | every question of the commission, answered with evidence labels |
 | [`docs/THEOREMS.md`](docs/THEOREMS.md) | proofs and attributions |
-| [`review/`](review) | the mathematical referee and the sceptic who rebuilt the experiments |
+| [`review/`](review) | two referees, and the sceptic who rebuilt most of the one-dimensional experiments |
 | [`journal/JOURNAL.md`](journal/JOURNAL.md) | what happened in order, with failures and changes of mind |
 | [`docs/FOR_FUTURE_RESEARCHERS.md`](docs/FOR_FUTURE_RESEARCHERS.md) | engine guide, traps, open problems, how to run another blind trial |
 | [`blind/`](blind) | sealed trial: specimens, commitment, frozen answers, scoring |

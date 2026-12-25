@@ -27,7 +27,8 @@ v=pd.read_csv(D+'survey.csv');P=v.groupby(['B','t']).TV.mean().unstack();F=v.gro
 for B in P.index:
     p=P.loc[B];late=[t for t in p.index if t>=63];hi=p[[128,256,512,1024]].mean();mid=p[[96,192,384,768]].mean();last=p[late].max();fl=max(3*F[B],.004)
     if p.min()>.97*p[0]: k='kept'
-    elif B in (60,90,105,150,154): k='tidal'
+    elif B==154: k='focus'                                # the class of 180: never leaves, see THEOREMS T4
+    elif B in (60,90,105,150): k='tidal'
     elif p[1024]>p[64]+.005>p[8]+.02: k='grows'          # rises through even steps 8, 64, 1024
     elif p[1024]<fl: k='sunk' if B in SURJ else 'lost'
     else: k='altered'
@@ -36,7 +37,7 @@ out['fate']=fate
 c=pd.read_csv(D+'calendar.csv');out['calendar']={int(B):[round(float(x),4) for x in g.groupby('t').TV.mean()] for B,g in c.groupby('B')};out['calFloor']={int(B):round(float(x),4) for B,x in c.groupby('B').TV0.mean().items()}
 # --- experiments added after the sceptic's report
 lo=pd.read_csv(D+'legacy_order.csv');out['order']=dict(scatter=round(float(((lo.d_fossil-lo.d_fossil2).abs()>.05).mean()),4),by=[round(float(((lo.d_fossil-lo[f'd{m}']).abs()>.05).mean()),4) for m in range(1,7)])
-lt=pd.read_csv(D+'lifetime.csv');out['life58']=[[int(k),int(g.t_event.median())] for k,g in lt[(lt.B==40)&(lt.A==58)].groupby('s')];lt=lt[(lt.B==40)&(lt.A==78)];out['life']=[[int(k),int(g.t_event.median()),round(2**(k+1)*0.693147,1)] for k,g in lt.groupby('s')]
+lt=pd.read_csv(D+'lifetime.csv');out['life58']=[[int(k),int(g.t_event.median())] for k,g in lt[(lt.B==40)&(lt.A==58)&(lt.s<=10)].groupby('s')];lt=lt[(lt.B==40)&(lt.A==78)];out['life']=[[int(k),int(g.t_event.median()),round(2**(k+1)*0.693147,1)] for k,g in lt.groupby('s')]
 dn=pd.read_csv(D+'density.csv');m=dn.groupby(['B','t'])[['TV_coin','TV_density']].mean();a=dn.groupby('t')[['TV_coin','TV_density']].mean();out['density']=dict(all=[round(float(x),3) for x in a.loc[1000]],**{str(B):[[round(float(x),3) for x in m.loc[(B,t)]] for t in(0,1000)] for B in(184,14,43,142)})
 ps=pd.read_csv(D+'persist.csv');out['persist']={int(k):[int((g.e300>.05).sum()),int(((g.e300>.05)&(g.eT>.05)).sum()),len(g)] for k,g in ps.groupby('s')}
 out['rockfit']=json.load(open(D+'rock_fit.json'))

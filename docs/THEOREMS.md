@@ -1,6 +1,6 @@
 # Mathematical results
 
-*Third edition. The second corrected T1, T3, T4(c) and T5 after review/REFEREE.md. The third follows review/REPLICATION.md: T4 is reworded, T7 and T8 are new and have NOT been refereed.*
+*Third edition. The second corrected T1, T3, T4(c) and T5 after review/REFEREE.md. The third follows review/REPLICATION.md: T4 is reworded, T7 and T8 are new. Both were checked by review/SECOND_REFEREE.md, which also supplied the proof of T8.*
 
 Setting. Cells x_i in {0,1}, i in Z. A *law* is an elementary cellular automaton F_n (Wolfram number n). A *history* is a word of laws; its present
 is the image of the *creation* measure mu under the composite map. Unless said otherwise mu is the uniform (fair-coin) measure.
@@ -49,7 +49,7 @@ A∘P and A have the same fossil for every surjective P. This does not explain e
 Both presents are hidden Markov processes with N1, N2 states and agree iff they agree on words of length <= N1+N2-1. We decide by linear algebra modulo the fixed prime 2^61-1.
 "Different" is rigorous. "Identical" means *identical modulo 2^61-1*: overwhelming evidence, not strictly a proof.
 
-## T7. The dictionary: why {28,56,70,98} and {50,76} are twins [derived; ours as far as we know; not refereed]
+## T7. The dictionary: why {28,56,70,98} and {50,76} are twins [proved; standard method, instance ours as far as we know]
 By T5 and mirror symmetry it is enough to compare 76 and 28.
 - Law 76 outputs 1 at the first and at the last cell of every run of ones. Call a mark F if it is the first cell of its run (also when the run has one cell), L if it is a last cell that is not first.
 - Law 28 outputs 1 at i iff x_{i-1}x_i = 01 (call it U) or x_{i-1}x_ix_{i+1} = 100 (call it D).
@@ -63,18 +63,24 @@ Read left to right from fair coins, the gaps g (number of 0s between consecutive
 | L or D | F or U | g >= 1 | 2^-g |
 
 *Check.* After F: the run goes on for exactly g+1 more cells (L), or the run is this one cell and g zeros follow (F). After U: ones continue for g cells and then 00 (D, seen at its first 0), or ones continue for g-1 cells and then 01 (U).
-After L or D: zeros until the next one; after D the first of them is already known. The two tables are identical, a mark determines the state of the coins to its right up to fresh coins, and both processes are stationary, so the laws of the two outputs are equal. []
-The proof gives more: replacing F by U and L by D is an invertible translation of beginnings x -> x' with F_76(x) = F_28(x') *cell for cell*, taking fair coins to fair coins. `experiments/dictionary.py` checks it exhaustively on small rings (28,352 rings, no failure).
-It is not a cellular automaton, because telling F from L and carrying the state may need an unbounded look to the side.
+After L or D: zeros until the next one; after D the first of them is already known. The two tables are identical, a mark determines the state of the coins to its right up to fresh coins, and both processes are stationary. The two-state chain is irreducible with finite mean gap, so there is only one stationary process with this table, and the laws of the two outputs are equal. []
+*Shorter proof (second referee).* On a ring of N cells the translation below is a bijection, so both laws give every output row equally often; words of w cells have the same probabilities on a ring of N >= w+2 cells as on the line. []
+The proof gives more: replacing F by U and L by D is an invertible translation of beginnings x -> x' with F_76(x) = F_28(x') *cell for cell*, taking fair coins to fair coins. (On a ring the all-0 and all-1 rows have no marks and map to themselves.) `experiments/dictionary.py` checks every ring of 3-13 cells and 4,000 random rings each of 14, 15 and 16 cells; the second referee checked all rings of 1-16 cells with other code. No failure.
+The translation needs an unbounded look to the side, and no cellular automaton P whatever satisfies F_76 = F_28 P (proof in review/SECOND_REFEREE.md).
 
-## T8. An afterlife that doubles [exact counts + heuristic argument, not a proof]
-Law 78 reigns s steps, then law 40 for ever.
-(a) *Law 40 dies on the infinite line* (observation and argument due to the sceptic). In the frame moving with the pattern, u_j <- u_j AND (u_{j-2} XOR u_{j-1}). Ones can only die, and a pair 00 removes at least one further 1 per step to its right. Pairs 00 have positive density, so every 1 dies.
-(b) *Exact counts.* After 78^s from fair coins, P(00) = 3 * 2^-(s+3) for s = 1..9 (block counts) and the density of ones is 9/16 for s >= 2.
-(c) *Lifetime.* After a two-step transient of law 40 the density of runs "1 then 00" times 2^s tends to 9/32 (0.2656 at s=3, 0.2793 at s=5, two steps in). Each front removes one 1 per step, that is 16/9 cells per step. If fronts start independently, a 1 is still alive after t steps with
-probability exp(-(9/32)(16/9) 2^-s t) = exp(-t / 2^(s+1)): **mean lifetime 2^(s+1), half-life 2^(s+1) ln 2.** Measured half-lives for s = 4..12: 21, 43, 88, 171, 358, 667, 1442, 3031, 5921; formula: 22, 44, 89, 177, 355, 710, 1420, 2839, 5678.
-(d) *Other protectors* [observed]. Laws 79, 92 and 93 also double (92 is the mirror image of 78, and 79 of 93, but law 40 is not its own mirror image, so this is not automatic). Laws 58 and 114 protect with half-lives of only about 4s (3, 5, 8, 12, 15, 19, 25, 29, 35, 39 for s = 1..10).
-Missing for a proof: the formula P(00) for all s, the limit 9/32, and the independence of fronts.
+## T8. An afterlife that doubles [found by measurement; proof by the second referee, main steps rechecked by us]
+Law 78 reigns s steps from fair coins, then law 40 for ever. **As s grows, (lifetime of a randomly chosen 1) / 2^(s+1) tends to an exponential variable of mean 1, and the mean lifetime / 2^(s+1) tends to 1.** Half-life: about 2^(s+1) ln 2.
+
+(a) *Law 40 kills behind every 00* (sceptic). In the frame moving with the pattern, u_j <- u_j AND (u_{j-2} XOR u_{j-1}). Ones can only die, and a pair 00 removes at least one further 1 per step to its right.
+(b) *Blocks stay independent.* Cut the beginning into blocks 0^z 1^n (z, n >= 1): independent, with P(z,n) = 2^-(z+n) and mean length 4. Under law 78 the first cell of a block stays 0, because its left neighbour is 1, and the last cell stays 1, because its right neighbour is 0. So each block evolves alone.
+(c) *Flaws, exactly.* After one step a run of n >= 3 ones becomes 1 0^{n-2} 1; then each gap of two or more zeros loses one zero per step. After s steps the gaps are max(z-s,1) and max(n-1-s,1), so for every s >= 1
+P(00) = sum_z 2^-(z+2) (z-s-1)^+ + sum_n 2^-(n+2) (n-s-2)^+ = 2^-(s+2) + 2^-(s+3) = **3 * 2^-(s+3)**. The density of ones is 9/16 for every s >= 2.
+(d) *Fronts.* Wedges start at gaps of two or more zeros, and at each 111, which law 40 turns into a gap. Their density tends to (9/32) 2^-s. Each front removes one 1 per step, on average 16/9 cells in the moving frame.
+(e) *Lifetime.* Up to a bounded error a 1 dies at a time equal to the number of ones between it and the nearest front on its left. By (b) that number is a geometric sum over independent blocks, with mean about 2^(s+1). Details: review/SECOND_REFEREE.md. []
+
+*Measured half-lives* for s = 4..12: 21, 43, 88, 171, 358, 667, 1442, 3031, 5921. Formula: 22, 44, 89, 177, 355, 710, 1420, 2839, 5678.
+*Other protectors* [observed]. Of the 256 laws, 58, 78, 79, 92, 93 and 114 keep law 40 active for 300 steps after a reign of 32. Laws 79, 92 and 93 also double; the formula fits 92, while 79 and 93 live about 1.25 times longer.
+Laws 58 and 114 protect much more weakly. Half-lives are close to 4s up to s = 10, then grow faster (law 58: 39, 126, 327, 630, 1,210, 2,300 at s = 10, 20, 30, 40, 50, 60). Form unknown.
 
 ## Corrections to the first edition
 T1: "only destroyers are remembered" restricted to first laws and uniform creation. T2: "evidence" replaced by "deviation from chance". T3: sign loss, exactness by finite dependence, exponent rule corrected

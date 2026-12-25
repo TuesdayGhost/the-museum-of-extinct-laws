@@ -18,7 +18,7 @@ def back(z):                           # 28 -> 76
         if up[k] and not up[(k+1)%len(p)]: x[np.arange(i,j+1)%n]=1
     return x
 if __name__=='__main__':
-    # every ring of 3..16 cells, exhaustively
+    # every ring of 3..13 cells; 4,000 random rings each of 14, 15 and 16 cells
     bad=0;tot=0;skip=0
     for n in range(3,17):
         X=(np.arange(2**n)[:,None]>>np.arange(n))&1

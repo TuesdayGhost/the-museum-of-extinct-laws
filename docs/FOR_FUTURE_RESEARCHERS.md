@@ -2,7 +2,7 @@
 
 ## Start here (10 minutes)
 1. Open `museum/museum.html`. It is one file and needs no network.
-2. Read `docs/FINDINGS.md`, then `review/REFEREE.md` and `review/REPLICATION.md`. The reviews are more useful than the findings if you intend to disagree.
+2. Read `docs/FINDINGS.md`, then the three reports in `review/`. The reviews are more useful than the findings if you intend to disagree.
 3. `make -C engine && engine/bin/selftest` (seconds). Then `experiments/run_all.sh` for everything (about 4 minutes on four cores).
 
 ## The engine
@@ -37,12 +37,13 @@ A result of 1 means exact twins.
 - **Overflow looks like discovery.** Our first horizon table showed knowledge *increasing* with burial. Check the data-processing inequality in every pipeline.
 - **"Fossil changes behaviour" needs three controls:** coin flips, coin flips at the fossil's density, and a chain matching its 2-cell statistics. Most effects die at the second or third. For slow changes add a density control as well: law 184 fooled us.
 - **A finite ring is not a universe.** Two of our showpieces reverse on an infinite row, after a time that grows exponentially with the first reign. Ask for the lifetime before writing "for ever".
+- **Ten points are not a law.** We called a cost geometric from four points and a lifetime linear from ten. Both were wrong. Extend the range before naming the curve.
 - **Creation is a parameter.** It replaced noise as the place where the investigator's choice can hide. Vary it (`experiments/creation.py`).
 - **Captions are claims.** We first labelled 2-D exhibits by guess and several were wrong. Labels are now computed from measurements.
 
 ## Open problems, roughly by how much we want the answer
 1. **Dictionaries.** T7 explains one pair of twin families by an invertible rewriting of beginnings. The census found 383,808 coincidental phantoms. How many have a dictionary of this kind? Is there always one? A general theory would say when two laws are the same law in different words.
-2. **The doubling afterlife.** Prove T8: the exact flaw density for all s, the limit 9/32, and the independence of the fronts. Why do 78, 79, 92 and 93 give an exponential lifetime but 58 and 114 a linear one? Which other laws have protectors?
+2. **Protectors.** T8 settles law 78. Laws 79 and 93 also double but live about 1.25 times longer (front density perhaps 7/32): prove it. After laws 58 and 114 the half-life starts near 4s and then speeds up; from s = 40 it seems to double every 11 to 13 steps. What is its form? Which other laws have protectors?
 3. **Phantoms in general.** For a random pair of maps in a larger family (4 neighbours, 3 states), does the phantom rate fall to zero, and how fast? Our 7.1% is one family and one-step reigns only.
 4. **Longer reigns.** We enumerated reigns of one step (a few experiments go to 4). Everything about the phantom rate for long reigns is unknown.
 5. **The rock law.** The cost of naming the oldest law grows roughly as K^4 up to K = 8. Why four? Does it stay a power law? (If the number of possible worlds keeps growing exponentially, an exponential must probably win in the end.)

@@ -1,0 +1,3 @@
+rings checked 28352 failures 0 (all-0 and all-1 rings skipped: 24 )
+million cells: same present True  invertible True
+distance from coins, 8-cell words: x 0.0059, translated x 0.0062  cells changed 0.250
